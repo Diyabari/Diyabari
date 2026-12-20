@@ -1,7 +1,7 @@
 # Hi there, I'm Diya Bari! 👋
 
 🎓 Third-Year B.Sc. Information Technology Student  
-💻 Aspiring Software Developer | Exploring AI & Technology
+Exploring AI & Technology
 
 I'm an IT student passionate about learning new technologies, building projects, and improving my problem-solving skills.
 
